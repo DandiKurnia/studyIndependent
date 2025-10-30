@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Artikel & Kontak - Candi Borobudur</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Font Awesome untuk ikon sosial media -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <h1>Website Candi Borobudur</h1>
+      <nav>
+        <a id="btnArtikel">Artikel</a>
+        <a id="btnKontak">Kontak</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="artikelSection">
+        <article>
+          <h2>Sejarah & Keindahan Candi Borobudur</h2>
+          <p>
+            Candi Borobudur adalah sebuah <strong>candi Buddha</strong> yang
+            terletak di Magelang, Jawa Tengah. Candi ini diakui sebagai warisan
+            dunia UNESCO dan merupakan candi Buddha terbesar di dunia. Dibangun
+            pada abad ke-9 pada masa Dinasti Syailendra, Borobudur menampilkan
+            seni arsitektur yang luar biasa dan penuh makna filosofis.
+          </p>
+
+          <h3>Keistimewaan</h3>
+          <ul>
+            <li>
+              Memiliki lebih dari <em>2.600 panel relief</em> yang bercerita
+              tentang ajaran Buddha.
+            </li>
+            <li>
+              Terdiri dari <em>504 arca Buddha</em> yang tersebar di setiap
+              tingkat.
+            </li>
+            <li>
+              Struktur berbentuk <em>mandala</em>, melambangkan kosmologi alam
+              semesta.
+            </li>
+          </ul>
+
+          <blockquote>
+            “Borobudur bukan hanya candi, tapi juga karya seni dan simbol
+            spiritualitas yang menyatukan budaya dan agama.”
+          </blockquote>
+        </article>
+
+        <aside>
+          <h3>Gambar Ilustrasi</h3>
+          <img src="images/bodobudur.jpg" alt="Ilustrasi Artikel" />
+        </aside>
+      </section>
+
+      <section id="kontak">
+        <h2>Kontak Kami</h2>
+        <p>Silakan isi form berikut untuk menghubungi kami:</p>
+        <form>
+          <input type="text" name="nama" placeholder="Nama Lengkap" required />
+          <input
+            type="email"
+            name="email"
+            placeholder="Alamat Email"
+            required
+          />
+          <textarea
+            name="pesan"
+            rows="4"
+            placeholder="Pesan Anda..."
+            required
+          ></textarea>
+          <button type="submit">
+            <i class="fa-solid fa-paper-plane"></i> Kirim
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Artikel Candi Borobudur. All rights reserved.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </footer>
+
+    <script>
+      const btnArtikel = document.getElementById('btnArtikel');
+      const btnKontak = document.getElementById('btnKontak');
+      const artikelSection = document.getElementById('artikelSection');
+      const kontakSection = document.getElementById('kontak');
+
+      // Default tampil artikel
+      artikelSection.style.display = 'flex';
+      kontakSection.style.display = 'none';
+
+      btnArtikel.addEventListener('click', () => {
+        artikelSection.style.display = 'flex';
+        kontakSection.style.display = 'none';
+      });
+
+      btnKontak.addEventListener('click', () => {
+        artikelSection.style.display = 'none';
+        kontakSection.style.display = 'block';
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "javascript-testing-assessment",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Assessment for writing JavaScript test code",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test index.test.js"
+  },
+  "keywords": ["javascript", "testing", "node"],
+  "author": "",
+  "license": "ISC"
+}

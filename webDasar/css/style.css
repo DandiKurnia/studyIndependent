@@ -1,0 +1,232 @@
+/* General Reset */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html {
+	height: 100%;
+}
+
+/* Dark Theme Colors */
+body {
+	display: flex;
+	flex-direction: column;
+	font-family: Arial, sans-serif;
+	background-color: #1c1c1c;
+	color: #f0f0f0;
+	line-height: 1.6;
+	height: 100%;
+}
+
+/* Layout Styling */
+.header,
+.footer {
+	background-color: #333;
+	padding: 1em;
+	text-align: center;
+}
+
+.header h1 {
+	margin-bottom: 0.5em;
+}
+
+.nav ul {
+	list-style: none;
+	display: flex;
+	justify-content: center;
+	gap: 1em;
+}
+
+.nav ul li a {
+	color: #fff;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.nav ul li a:hover {
+	text-decoration: underline;
+}
+
+.main {
+	flex: 1;
+	display: flex;
+	flex-direction: row;
+	gap: 1.5em;
+	padding: 1.5em;
+	align-items: center;
+}
+
+.content {
+	flex: 2;
+}
+
+.home p {
+	text-align: justify;
+}
+
+.content article {
+	display: none;
+}
+
+.content article.active {
+	display: block;
+}
+
+.button {
+	padding: 0.8rem;
+	background-color: #292929;
+	display: inline-block;
+	border-radius: 0.5rem;
+	margin-top: 1rem;
+	cursor: pointer;
+}
+
+.button a {
+	color: #f0f0f0;
+	margin-right: 0.2rem;
+	text-decoration: none;
+}
+
+.button i {
+	transition: transform 0.3s ease;
+	display: inline-block;
+}
+
+.button:hover i {
+	transform: translateX(3px);
+}
+
+.aside {
+	flex: 1;
+	display: flex;
+	justify-content: center;
+}
+
+.div {
+	display: inline-block;
+	background-color: #292929;
+	padding: 2rem;
+	border-radius: 5px;
+}
+
+.div2 {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.aside img {
+	max-width: 100%;
+	height: auto;
+	border-radius: 5px;
+	width: 23rem;
+}
+
+.icon {
+	display: inline;
+	padding: 0.5rem;
+	background-color: #f0f0f0;
+	color: black;
+	border-radius: 0.5rem;
+	text-decoration: none;
+	margin-right: 0.5rem;
+}
+
+.icon:hover {
+	opacity: 70%;
+}
+
+/* CONTACT */
+.container {
+	display: flex;
+	justify-content: center;
+}
+
+.contact h2 {
+	margin-bottom: 1rem;
+}
+
+.form-container {
+	width: 100%;
+	max-width: 400px;
+	text-align: center;
+}
+
+.form-group {
+	margin-bottom: 1.5rem;
+	text-align: left;
+}
+
+label {
+	font-size: 1rem;
+	margin-bottom: 0.5rem;
+	display: block;
+	color: #f0f0f0;
+}
+
+input[type="text"],
+input[type="email"] {
+	width: 100%;
+	padding: 0.75rem;
+	margin-top: 0.5rem;
+	border: none;
+	border-bottom: 2px solid #ccc;
+	font-size: 1rem;
+	outline: none;
+	background-color: transparent;
+	color: white;
+	transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus {
+	border-bottom-color: #333;
+}
+
+.submit-btn {
+	width: 100%;
+	padding: 0.75rem;
+	background-color: #333;
+	color: #fff;
+	font-size: 1rem;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+	transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+	background-color: #555;
+}
+
+/* END CONTACT */
+
+footer {
+	text-align: center;
+	padding: 10px;
+	background-color: #333;
+	color: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+	.main {
+		flex-direction: column;
+	}
+}
+
+@media (max-width: 426px) {
+	.content {
+		flex: 1;
+	}
+	.container {
+		display: block;
+		width: 100%;
+		max-width: 100%;
+	}
+	.form-container {
+		max-width: 100%;
+	}
+}

@@ -1,0 +1,8 @@
+@import 'tailwindcss';
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-gray-1000: #222831;
+  --color-gray-1100: #393e46;
+  --color-blue-1000: #0f3460;
+}

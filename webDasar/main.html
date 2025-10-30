@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Website with Semantic HTML</title>
+		<link rel="stylesheet" href="css/style.css" />
+		<script src="https://kit.fontawesome.com/ba64e8cd6f.js" crossorigin="anonymous"></script>
+	</head>
+	<body>
+		<header class="header">
+			<h1>CANDI PRAMBANAN</h1>
+			<nav class="nav">
+				<ul>
+					<li><a onclick="showSection('home')">Home</a></li>
+					<li><a onclick="showSection('contact')">Contact</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<main class="main">
+			<div class="content">
+				<!--aLEFT -->
+				<article class="menu home active">
+					<!-- HOME -->
+					<h2>WHAT'S ?</h2>
+					<p>
+						Candi Prambanan is a large Hindu temple complex located near Yogyakarta, Indonesia. Built in the 9th century, it is dedicated to the Trimurti: Brahma, Vishnu, and Shiva. The central temple, towering at 47 meters, is devoted to
+						Shiva. Prambanan is renowned for its intricate stone carvings depicting ancient Hindu epics like the Ramayana. As a UNESCO World Heritage Site, it is one of Southeast Asia's most impressive examples of Hindu architecture and a
+						major tourist attraction in Indonesia.
+					</p>
+					<div class="button">
+						<a onclick="showSection('contact')">Contact Me</a>
+						<i class="fa-solid fa-chevron-right"></i>
+					</div>
+				</article>
+				<!-- END HOME -->
+
+				<!-- CONTACT -->
+				<article class="menu contact">
+					<div class="container">
+						<div class="form-container">
+							<h2>Contact</h2>
+							<form action="#" method="post">
+								<div class="form-group">
+									<label for="name">Full Namee</label>
+									<input type="text" id="name" name="name" placeholder="Enter your name" required />
+								</div>
+
+								<div class="form-group">
+									<label for="email">Email</label>
+									<input type="email" id="email" name="email" placeholder="Enter your email" required />
+								</div>
+								<button type="submit" class="submit-btn">SEND</button>
+							</form>
+						</div>
+					</div>
+				</article>
+				<!-- END CONTACT -->
+			</div>
+
+			<!-- LEFT -->
+
+			<!-- RIGHT -->
+			<aside class="aside">
+				<div class="div">
+					<div class="div2">
+						<img src="assets/prambanan.jpg" alt="Image" />
+						<br />
+						<div class="divIcon">
+							<a href="instagram.com" target="_blank" class="icon"><i class="fa-brands fa-instagram"></i></a>
+							<a href="facebook.com" target="_blank" class="icon"><i class="fa-brands fa-facebook"></i></a>
+							<a href="twitter.com" target="_blank" class="icon"><i class="fa-solid fa-x"></i></a>
+						</div>
+					</div>
+				</div>
+			</aside>
+			<!-- END RIGHT -->
+		</main>
+
+		<footer class="footer">
+			<p>&copy; 2024 Website by Dandi</p>
+		</footer>
+
+		<script>
+			function showSection(menuClass) {
+				const sections = document.querySelectorAll(".menu");
+				sections.forEach((section) => section.classList.remove("active"));
+				document.getElementsByClassName(menuClass)[0].classList.add("active");
+			}
+		</script>
+	</body>
+</html>
